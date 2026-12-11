@@ -6,6 +6,8 @@
 
 [這次期中複習](https://rtxmythically.github.io/calculus-stewart-study/#midterm-review) 依學生回報的 Zill 亞洲版 §2.3（含）與老師點名的自然對數微分證明安排。含導數定義示範、自寫證明與四校選題路線。
 
+[期末複習](https://rtxmythically.github.io/calculus-stewart-study/#final-review) 依 Zill 亞洲版目錄對照第 5～7 章。§5.1 依書頁 268–269 講解反導函數、不定積分，並用原書例題自測。提示與解答按鈕預設收起。
+
 課堂教材為 Zill / Wright 的 *Calculus: Early Transcendentals, 4/e Asia Edition*（2021，ISBN 9789867696366）。目前未取得該版本全文，本站不提供其未經核對的頁碼或題目。保留的原書閱讀器與 74 道選題來自 Stewart、Clegg、Watson 的 *Calculus: Early Transcendentals, Ninth Edition, Metric Version*，明確標示為補充教材。
 
 - 點原書圖片或「放大原書頁與圖表」會在同頁開啟閱讀視窗，可縮放至 300%。
